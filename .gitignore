@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+*.egg
+
+# Output
+output/
+产出/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Backups
+.backups/
+$备份目录/
+
+# Cache
+.pytest_cache/
+*.pyc
+__pycache__/
+
+# Temp
+temp/
+tmp/
